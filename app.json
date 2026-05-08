@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "d0299208-401b-427c-b7f1-8145a3e96566"
+      }
+    },
+    "android": {
+      "package": "com.soutoro.pomodoro"
+    }
+  }
+}
